@@ -43,13 +43,13 @@
     },
     {
       "id": "kpi-proyectos",
-      "number": "9 Projects",
-      "label": "Data Analysis",
+      "number": "10 Projects",
+      "label": "Data Analytics",
       "icon": "fas fa-diagram-project",
       "target": "proyectosSection",
-      "tooltip": "View Data Analysis projects",
+      "tooltip": "View Data Analytics projects",
       "category": "Projects & Portfolio",
-      "impact": "Development of analytics solutions and interactive dashboards in Power BI, advanced Excel, SQL, Python, GTM, GA4, and Data Studio."
+      "impact": "Development of analytics solutions and interactive dashboards in Power BI, BigQuery, advanced Excel, SQL, Python, GTM, GA4, and Looker Studio."
     },
     {
       "id": "kpi-certificados",

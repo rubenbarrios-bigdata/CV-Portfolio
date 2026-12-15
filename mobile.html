@@ -3867,11 +3867,11 @@
                     <div class="stat-label">Sector Bancario</div>
                 </div>
             </a>
-            <a href="#proyectosSection" class="stat-card" id="kpi-proyectos" onclick="handleKpiClick('kpi-proyectos', '9 Proyectos', 'Análisis de Datos', 'proyectosSection'); scrollToTarget('proyectosSection'); return false;" title="Ver proyectos de Análisis de Datos">
+            <a href="#proyectosSection" class="stat-card" id="kpi-proyectos" onclick="handleKpiClick('kpi-proyectos', '10 Proyectos', 'Análisis de Datos', 'proyectosSection'); scrollToTarget('proyectosSection'); return false;" title="Ver proyectos de Análisis de Datos">
                 <span class="stat-arrow"><i class="fas fa-arrow-up-right-from-square"></i></span>
                 <div class="stat-icon"><i class="fas fa-diagram-project"></i></div>
                 <div class="stat-content">
-                    <div class="stat-number">9 Proyectos</div>
+                    <div class="stat-number">10 Proyectos</div>
                     <div class="stat-label">Análisis de Datos</div>
                 </div>
             </a>
@@ -4059,10 +4059,28 @@
                     </h2>
 
                     <div class="project-grid" id="projectGrid">
+                        <!-- Analítica Digital & Paid Media End-to-End – NovaShop (Proyecto Destacado) -->
+                        <div class="project-item project-mvp-highlight" onclick="window.open('https://app.powerbi.com/view?r=eyJrIjoiZWU2YTc2MDItY2YwNC00YzM0LWI3NWUtZGNmMjBkNWQ2MmIzIiwidCI6IjgxY2NjYzQzLWI1NjEtNDFmNy05NDgwLWU5ZThmMDI3YzQ0MyIsImMiOjR9', '_blank', 'noopener')" title="Abrir dashboard interactivo" role="link" tabindex="0">
+                            <div class="project-title-row">
+                                <span class="project-name"><i class="fas fa-bullhorn" style="color: var(--accent); margin-right: 6px;"></i> Analítica Digital & Paid Media End-to-End – NovaShop</span>
+                                <div class="project-badges-group">
+                                    <span class="project-tech-badge">GTM · GA4 · BigQuery · Power BI | E2E</span>
+                                    <a href="https://app.powerbi.com/view?r=eyJrIjoiZWU2YTc2MDItY2YwNC00YzM0LWI3NWUtZGNmMjBkNWQ2MmIzIiwidCI6IjgxY2NjYzQzLWI1NjEtNDFmNy05NDgwLWU5ZThmMDI3YzQ0MyIsImMiOjR9" target="_blank" rel="noopener" class="project-pbi-pill" title="Ver Dashboard en vivo en Power BI" onclick="event.stopPropagation();"><i class="fas fa-chart-pie"></i> Ver Dashboard <i class="fas fa-external-link-alt" style="font-size:0.65rem;"></i></a>
+                                    <a href="https://github.com/rubenbarrios-bigdata/digital-analytics-paid-media-e2e" target="_blank" rel="noopener" class="project-github-pill" title="Ver repositorio en GitHub" onclick="event.stopPropagation();"><i class="fab fa-github"></i> Repositorio <i class="fas fa-external-link-alt" style="font-size:0.65rem;"></i></a>
+                                </div>
+                            </div>
+                            <ul class="project-bullets">
+                                <li>Implementación real en vivo de GTM, GA4 y Consent Mode v2 sobre tienda e-commerce propia (NovaShop).</li>
+                                <li>Modelado de 90 días de campañas Paid Media (Google Ads, Meta Ads, TikTok Ads, Display y DV360) en BigQuery bajo Esquema Estrella.</li>
+                                <li>Dashboard interactivo en Power BI + DAX con KPIs de rentabilidad (ROAS, CPA, CTR, CVR), gobernanza UTM y reconciliación de ventas.</li>
+                                <li>Auditoría end-to-end del embudo de compra (Antes vs. Después) y validación en tiempo real en GA4 DebugView.</li>
+                            </ul>
+                        </div>
+
                         <!-- Mate-Mático (MVP Destacado) -->
                         <a href="https://github.com/rubenbarrios-bigdata/Analitica-Digital-Mate-matico" target="_blank" rel="noopener" class="project-item project-mvp-highlight" title="Ver repositorio en GitHub">
                             <div class="project-title-row">
-                                <span class="project-name">Mate-Mático – Data Analytics (Innova Lab).</span>
+                                <span class="project-name">Mate-Mático – Data Analytics & Digital Analyst (Innova Lab).</span>
                                 <div class="project-badges-group">
                                     <span class="project-tech-badge">Jul. 2026 – Ago. 2026 | Proyecto MVP</span>
                                     <span class="project-github-pill"><i class="fab fa-github"></i> Repositorio <i class="fas fa-external-link-alt"></i></span>
@@ -4878,7 +4896,7 @@ function initTelemetryListeners() {
             { id: "kpi-fraude", number: "+4 Años", label: "Analista de Datos", icon: "fas fa-chart-column", target: "exp-fraude", tooltip: "Ver experiencia en Prevención de Fraudes", category: "Experiencia Especializada", impact: "Monitoreo continuo de transacciones, detección temprana de patrones anómalos y mitigación de contracargos en operaciones de alto volumen." },
             { id: "kpi-ratio", number: "0,150 ➔ 0,030", label: "Ratio Fraude (-80%)", icon: "fas fa-chart-line", target: "logro-fraude", tooltip: "Ver logro en reducción de ratio de fraude", category: "Impacto de Negocio", impact: "Optimización de reglas y scoring de riesgo reduciendo drásticamente las pérdidas económicas directas y falsos positivos." },
             { id: "kpi-bancaria", number: "+15 Años", label: "Sector Bancario", icon: "fas fa-university", target: "exp-bancaria", tooltip: "Ver experiencia en sector bancario", category: "Trayectoria Financiera", impact: "Sólida comprensión del negocio financiero, comercio exterior, normativas cambiarias, conciliaciones y trazabilidad de fondos." },
-            { id: "kpi-proyectos", number: "9 Proyectos", label: "Análisis de Datos", icon: "fas fa-diagram-project", target: "proyectosSection", tooltip: "Ver proyectos de Análisis de Datos", category: "Proyectos & Portafolio", impact: "Desarrollo de soluciones analíticas y dashboards interactivos en Power BI, Excel avanzado, SQL, Python, GTM, GA4 y Data Studio." },
+            { id: "kpi-proyectos", number: "10 Proyectos", label: "Análisis de Datos", icon: "fas fa-diagram-project", target: "proyectosSection", tooltip: "Ver proyectos de Análisis de Datos", category: "Proyectos & Portafolio", impact: "Desarrollo de soluciones analíticas y dashboards interactivos en Power BI, BigQuery, Excel avanzado, SQL, Python, GTM, GA4 y Looker Studio." },
             { id: "kpi-certificados", number: "11 Certificados", label: "Análisis de Datos + IA", icon: "fas fa-certificate", target: "certificationsSection", tooltip: "Ver Certificados en Análisis de Datos + IA", category: "Certificaciones & Formación", impact: "Certificados profesionales emitidos por Udemy, IBM SkillsBuild, GCBA Talento Tech, Analytics Way y Datax." },
             { id: "kpi-herramientas", number: "+10 Herramientas", label: "Habilidades Técnicas + IA", icon: "fas fa-tools", target: "skillsSection", tooltip: "Ver Habilidades Técnicas y herramientas", category: "Stack Tecnológico", impact: "Dominio técnico en Power BI, SQL, Python, Excel, Google Sheets, GTM, GA4, BigQuery, Supabase y herramientas de IA Generativa." }
         ];
@@ -4887,7 +4905,7 @@ function initTelemetryListeners() {
             { id: "kpi-fraude", number: "+4 Years", label: "Data Analyst", icon: "fas fa-chart-column", target: "exp-fraude", tooltip: "View Fraud Prevention experience", category: "Specialized Experience", impact: "Continuous transaction monitoring, early anomaly detection, and chargeback mitigation in high-volume operations." },
             { id: "kpi-ratio", number: "0.150 ➔ 0.030", label: "Fraud Ratio (-80%)", icon: "fas fa-chart-line", target: "logro-fraude", tooltip: "View fraud ratio reduction achievement", category: "Business Impact", impact: "Risk rules and scoring optimization drastically reducing direct financial losses and false positives." },
             { id: "kpi-bancaria", number: "+15 Years", label: "Banking Sector", icon: "fas fa-university", target: "exp-bancaria", tooltip: "View banking sector experience", category: "Financial Career", impact: "Strong understanding of financial business, foreign trade, exchange regulations, reconciliations, and fund traceability." },
-            { id: "kpi-proyectos", number: "9 Projects", label: "Data Analytics", icon: "fas fa-diagram-project", target: "proyectosSection", tooltip: "View Data Analytics projects", category: "Projects & Portfolio", impact: "Development of analytical solutions and interactive dashboards in Power BI, advanced Excel, SQL, Python, GTM, GA4, and Looker Studio." },
+            { id: "kpi-proyectos", number: "10 Projects", label: "Data Analytics", icon: "fas fa-diagram-project", target: "proyectosSection", tooltip: "View Data Analytics projects", category: "Projects & Portfolio", impact: "Development of analytical solutions and interactive dashboards in Power BI, BigQuery, advanced Excel, SQL, Python, GTM, GA4, and Looker Studio." },
             { id: "kpi-certificados", number: "11 Certificates", label: "Data Analytics + AI", icon: "fas fa-certificate", target: "certificationsSection", tooltip: "View Certificates in Data Analytics + AI", category: "Certifications & Training", impact: "Professional credentials issued by Udemy, IBM SkillsBuild, GCBA Talento Tech, Analytics Way, and Datax." },
             { id: "kpi-herramientas", number: "+10 Tools", label: "Technical Skills + AI", icon: "fas fa-tools", target: "skillsSection", tooltip: "View Technical Skills & Tools", category: "Tech Stack", impact: "Technical mastery in Power BI, SQL, Python, Excel, Google Sheets, GTM, GA4, BigQuery, Supabase, and Generative AI workflows." }
         ];
@@ -4940,8 +4958,40 @@ function initTelemetryListeners() {
         const projectsData = [
             {
                 name: {
-                    es: "Mate-Mático – Data Analytics (Innova Lab).",
-                    en: "Mate-Mático – Data Analytics (Innova Lab)"
+                    es: "Analítica Digital & Paid Media End-to-End – NovaShop",
+                    en: "Digital Analytics & Paid Media End-to-End – NovaShop"
+                },
+                icon: "fas fa-bullhorn",
+                url: "https://github.com/rubenbarrios-bigdata/digital-analytics-paid-media-e2e",
+                pbiUrl: "https://app.powerbi.com/view?r=eyJrIjoiZWU2YTc2MDItY2YwNC00YzM0LWI3NWUtZGNmMjBkNWQ2MmIzIiwidCI6IjgxY2NjYzQzLWI1NjEtNDFmNy05NDgwLWU5ZThmMDI3YzQ0MyIsImMiOjR9",
+                isMvp: true,
+                badge: {
+                    es: "GTM · GA4 · BigQuery · Power BI | E2E",
+                    en: "GTM · GA4 · BigQuery · Power BI | E2E"
+                },
+                pillText: {
+                    es: "Repositorio",
+                    en: "Repository"
+                },
+                bullets: {
+                    es: [
+                        "Implementación real en vivo de GTM, GA4 y Consent Mode v2 sobre tienda e-commerce propia (NovaShop).",
+                        "Modelado de 90 días de campañas Paid Media (Google Ads, Meta Ads, TikTok Ads, Display y DV360) en BigQuery bajo Esquema Estrella.",
+                        "Dashboard interactivo en Power BI + DAX con KPIs de rentabilidad (ROAS, CPA, CTR, CVR), gobernanza UTM y reconciliación de ventas.",
+                        "Auditoría end-to-end del embudo de compra (Antes vs. Después) y validación en tiempo real en GA4 DebugView."
+                    ],
+                    en: [
+                        "Live real-world implementation of GTM, GA4, and Consent Mode v2 on a custom e-commerce storefront (NovaShop).",
+                        "90-day Paid Media campaign modeling (Google Ads, Meta Ads, TikTok Ads, Display, and DV360) in BigQuery using a Star Schema.",
+                        "Interactive Power BI + DAX dashboard tracking profitability KPIs (ROAS, CPA, CTR, CVR), UTM governance, and sales reconciliation.",
+                        "End-to-end checkout funnel audit (Before vs. After) and real-time event validation in GA4 DebugView."
+                    ]
+                }
+            },
+            {
+                name: {
+                    es: "Mate-Mático – Data Analytics & Digital Analyst (Innova Lab).",
+                    en: "Mate-Mático – Data Analytics & Digital Analyst (Innova Lab)"
                 },
                 url: "https://github.com/rubenbarrios-bigdata/Analitica-Digital-Mate-matico",
                 isMvp: true,
@@ -5106,13 +5156,18 @@ function renderProjects(lang = 'es') {
                 if (p.isMvp) {
                     const pill = typeof p.pillText === 'object' ? (p.pillText[lang] || p.pillText.es) : (p.pillText || 'Repositorio');
                     const bullets = typeof p.bullets === 'object' && !Array.isArray(p.bullets) ? (p.bullets[lang] || p.bullets.es) : p.bullets;
+                    const pbiBtnHtml = p.pbiUrl ? `
+                                    <a href="${p.pbiUrl}" target="_blank" rel="noopener" class="project-pbi-pill" title="${pbiTitle}" onclick="event.stopPropagation(); handleProjectClick('project_demo', '${p.pbiUrl}');"><i class="fas fa-chart-pie"></i> ${liveDemoText} <i class="fas fa-external-link-alt" style="font-size:0.65rem;"></i></a>` : '';
+                    const mainMvpUrl = p.pbiUrl || p.url;
+                    const mainMvpType = p.pbiUrl ? 'project_demo' : 'project_repo';
+                    const mainMvpTitle = p.pbiUrl ? pbiTitle : repoTitle;
                     return `
-                        <div class="project-item project-mvp-highlight" onclick="handleProjectClick('project_repo', '${p.url}')" title="${repoTitle}" role="link" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.open('${p.url}', '_blank', 'noopener');}">
+                        <div class="project-item project-mvp-highlight" onclick="handleProjectClick('${mainMvpType}', '${mainMvpUrl}')" title="${mainMvpTitle}" role="link" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.open('${mainMvpUrl}', '_blank', 'noopener');}">
                             <div class="project-title-row">
-                                <span class="project-name">${title}</span>
+                                <span class="project-name">${iconHtml}${title}</span>
                                 <div class="project-badges-group">
-                                    <span class="project-tech-badge">${badgeText}</span>
-                                    <a href="${p.url}" target="_blank" rel="noopener" class="project-github-pill" onclick="event.stopPropagation(); handleProjectClick('project_repo', '${p.url}');"><i class="fab fa-github"></i> ${pill} <i class="fas fa-external-link-alt" style="font-size:0.65rem;"></i></a>
+                                    <span class="project-tech-badge">${badgeText}</span>${pbiBtnHtml}
+                                    <a href="${p.url}" target="_blank" rel="noopener" class="project-github-pill" title="${repoTitle}" onclick="event.stopPropagation(); handleProjectClick('project_repo', '${p.url}');"><i class="fab fa-github"></i> ${pill} <i class="fas fa-external-link-alt" style="font-size:0.65rem;"></i></a>
                                 </div>
                             </div>
                             <ul class="project-bullets">
@@ -5663,7 +5718,7 @@ function renderProjects(lang = 'es') {
                 'exp-fraude': { id: 'kpi-fraude', num: '+4 Años', label: 'Analista de Datos' },
                 'logro-fraude': { id: 'kpi-ratio', num: '0,150 ➔ 0,030', label: 'Ratio Fraude (-80%)' },
                 'exp-bancaria': { id: 'kpi-bancaria', num: '+15 Años', label: 'Sector Bancario' },
-                'proyectosSection': { id: 'kpi-proyectos', num: '9 Proyectos', label: 'Análisis de Datos' },
+                'proyectosSection': { id: 'kpi-proyectos', num: '10 Proyectos', label: 'Análisis de Datos' },
                 'certificationsSection': { id: 'kpi-certificados', num: '11 Certificados', label: 'Análisis de Datos + IA' },
                 'skillsSection': { id: 'kpi-herramientas', num: '+10 Herramientas', label: 'Habilidades Técnicas + IA' }
             };
