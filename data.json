@@ -43,11 +43,11 @@
     },
     {
       "id": "kpi-proyectos",
-      "number": "10 Proyectos",
-      "label": "Análisis de Datos",
+      "number": "11 Proyectos",
+      "label": "Análisis de Datos & BI",
       "icon": "fas fa-diagram-project",
       "target": "proyectosSection",
-      "tooltip": "Ver proyectos de Análisis de Datos",
+      "tooltip": "Ver proyectos de Análisis de Datos & BI",
       "category": "Proyectos & Portafolio",
       "impact": "Desarrollo de soluciones analíticas y dashboards interactivos en Power BI, BigQuery, Excel avanzado, SQL, Python, GTM, GA4 y Looker Studio."
     },

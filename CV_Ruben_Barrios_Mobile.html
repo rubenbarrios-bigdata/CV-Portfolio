@@ -3867,12 +3867,12 @@
                     <div class="stat-label">Sector Bancario</div>
                 </div>
             </a>
-            <a href="#proyectosSection" class="stat-card" id="kpi-proyectos" onclick="handleKpiClick('kpi-proyectos', '10 Proyectos', 'Análisis de Datos', 'proyectosSection'); scrollToTarget('proyectosSection'); return false;" title="Ver proyectos de Análisis de Datos">
+            <a href="#proyectosSection" class="stat-card" id="kpi-proyectos" onclick="handleKpiClick('kpi-proyectos', '11 Proyectos', 'Análisis de Datos & BI', 'proyectosSection'); scrollToTarget('proyectosSection'); return false;" title="Ver proyectos de Análisis de Datos & BI">
                 <span class="stat-arrow"><i class="fas fa-arrow-up-right-from-square"></i></span>
                 <div class="stat-icon"><i class="fas fa-diagram-project"></i></div>
                 <div class="stat-content">
-                    <div class="stat-number">10 Proyectos</div>
-                    <div class="stat-label">Análisis de Datos</div>
+                    <div class="stat-number">11 Proyectos</div>
+                    <div class="stat-label">Análisis de Datos & BI</div>
                 </div>
             </a>
             <a href="#certificationsSection" class="stat-card" id="kpi-certificados" onclick="handleKpiClick('kpi-certificados', '11 Certificados', 'Análisis de Datos + IA', 'certificationsSection'); scrollToTarget('certificationsSection'); return false;" title="Ver Certificados en Análisis de Datos + IA">
@@ -4049,16 +4049,34 @@
 
                 </div>
 
-                <!-- Proyectos Destacados de Análisis de Datos -->
+                <!-- Proyectos Destacados de Análisis de Datos & BI -->
                 <div class="card" id="proyectosSection">
                     <h2 class="section-title">
-                        <span class="section-title-left" id="proyectosTitle"><i class="fas fa-project-diagram"></i>Proyectos de Análisis de Datos</span>
+                        <span class="section-title-left" id="proyectosTitle"><i class="fas fa-project-diagram"></i>Proyectos de Análisis de Datos & BI</span>
                         <a href="https://github.com/rubenbarrios-bigdata" target="_blank" rel="noopener" class="btn-action" style="font-size: 0.75rem; padding: 4px 10px;">
                             <span id="repoBtnText"><i class="fab fa-github"></i> Ver Repositorio</span>
                         </a>
                     </h2>
 
                     <div class="project-grid" id="projectGrid">
+                        <!-- BI Consulting — E-Commerce End-to-End Analytics -->
+                        <div class="project-item project-mvp-highlight" onclick="window.open('https://datastudio.google.com/reporting/09567fb9-55f4-4e64-b537-4e24e1f0f8e8', '_blank', 'noopener')" title="Abrir dashboard interactivo" role="link" tabindex="0">
+                            <div class="project-title-row">
+                                <span class="project-name"><i class="fas fa-chart-area" style="color: var(--accent); margin-right: 6px;"></i> BI Consulting — E-Commerce End-to-End Analytics</span>
+                                <div class="project-badges-group">
+                                    <span class="project-tech-badge">Google Sheets · Data Studio · Apps Script | E2E</span>
+                                    <a href="https://datastudio.google.com/reporting/09567fb9-55f4-4e64-b537-4e24e1f0f8e8" target="_blank" rel="noopener" class="project-pbi-pill" title="Ver Dashboard en vivo en Looker Studio" onclick="event.stopPropagation();"><i class="fas fa-chart-pie"></i> Ver Dashboard <i class="fas fa-external-link-alt" style="font-size:0.65rem;"></i></a>
+                                    <a href="https://github.com/rubenbarrios-bigdata/bi-consulting-ecommerce-analytics" target="_blank" rel="noopener" class="project-github-pill" title="Ver repositorio en GitHub" onclick="event.stopPropagation();"><i class="fab fa-github"></i> Repositorio <i class="fas fa-external-link-alt" style="font-size:0.65rem;"></i></a>
+                                </div>
+                            </div>
+                            <ul class="project-bullets">
+                                <li><strong>Etapa 1 — Fundamentos & Gobernanza:</strong> Definición de ROI de BI, marco ético y de privacidad de datos, y benchmarking con fuentes públicas.</li>
+                                <li><strong>Etapa 2 — Calidad de Datos & ETL (Google Sheets):</strong> Auditoría de 6 dimensiones de calidad, limpieza/normalización y modelado relacional con estadística descriptiva.</li>
+                                <li><strong>Etapa 3 — Dashboard Ejecutivo (Looker Studio):</strong> Tablero interactivo con KPIs MoM, métricas calculadas y filtrado cruzado por región, categoría y medio de pago.</li>
+                                <li><strong>Etapa 4 — Storytelling & Automatización (Google Slides):</strong> Diagnóstico estratégico para el Directorio (cuello de botella en cobranzas y plan de acción ROI) automatizado con Google Apps Script.</li>
+                            </ul>
+                        </div>
+
                         <!-- Analítica Digital & Paid Media End-to-End – NovaShop (Proyecto Destacado) -->
                         <div class="project-item project-mvp-highlight" onclick="window.open('https://app.powerbi.com/view?r=eyJrIjoiZWU2YTc2MDItY2YwNC00YzM0LWI3NWUtZGNmMjBkNWQ2MmIzIiwidCI6IjgxY2NjYzQzLWI1NjEtNDFmNy05NDgwLWU5ZThmMDI3YzQ0MyIsImMiOjR9', '_blank', 'noopener')" title="Abrir dashboard interactivo" role="link" tabindex="0">
                             <div class="project-title-row">
@@ -4896,7 +4914,7 @@ function initTelemetryListeners() {
             { id: "kpi-fraude", number: "+4 Años", label: "Analista de Datos", icon: "fas fa-chart-column", target: "exp-fraude", tooltip: "Ver experiencia en Prevención de Fraudes", category: "Experiencia Especializada", impact: "Monitoreo continuo de transacciones, detección temprana de patrones anómalos y mitigación de contracargos en operaciones de alto volumen." },
             { id: "kpi-ratio", number: "0,150 ➔ 0,030", label: "Ratio Fraude (-80%)", icon: "fas fa-chart-line", target: "logro-fraude", tooltip: "Ver logro en reducción de ratio de fraude", category: "Impacto de Negocio", impact: "Optimización de reglas y scoring de riesgo reduciendo drásticamente las pérdidas económicas directas y falsos positivos." },
             { id: "kpi-bancaria", number: "+15 Años", label: "Sector Bancario", icon: "fas fa-university", target: "exp-bancaria", tooltip: "Ver experiencia en sector bancario", category: "Trayectoria Financiera", impact: "Sólida comprensión del negocio financiero, comercio exterior, normativas cambiarias, conciliaciones y trazabilidad de fondos." },
-            { id: "kpi-proyectos", number: "10 Proyectos", label: "Análisis de Datos", icon: "fas fa-diagram-project", target: "proyectosSection", tooltip: "Ver proyectos de Análisis de Datos", category: "Proyectos & Portafolio", impact: "Desarrollo de soluciones analíticas y dashboards interactivos en Power BI, BigQuery, Excel avanzado, SQL, Python, GTM, GA4 y Looker Studio." },
+            { id: "kpi-proyectos", number: "11 Proyectos", label: "Análisis de Datos & BI", icon: "fas fa-diagram-project", target: "proyectosSection", tooltip: "Ver proyectos de Análisis de Datos & BI", category: "Proyectos & Portafolio", impact: "Desarrollo de soluciones analíticas y dashboards interactivos en Power BI, BigQuery, Excel avanzado, SQL, Python, GTM, GA4 y Looker Studio." },
             { id: "kpi-certificados", number: "11 Certificados", label: "Análisis de Datos + IA", icon: "fas fa-certificate", target: "certificationsSection", tooltip: "Ver Certificados en Análisis de Datos + IA", category: "Certificaciones & Formación", impact: "Certificados profesionales emitidos por Udemy, IBM SkillsBuild, GCBA Talento Tech, Analytics Way y Datax." },
             { id: "kpi-herramientas", number: "+10 Herramientas", label: "Habilidades Técnicas + IA", icon: "fas fa-tools", target: "skillsSection", tooltip: "Ver Habilidades Técnicas y herramientas", category: "Stack Tecnológico", impact: "Dominio técnico en Power BI, SQL, Python, Excel, Google Sheets, GTM, GA4, BigQuery, Supabase y herramientas de IA Generativa." }
         ];
@@ -4905,7 +4923,7 @@ function initTelemetryListeners() {
             { id: "kpi-fraude", number: "+4 Years", label: "Data Analyst", icon: "fas fa-chart-column", target: "exp-fraude", tooltip: "View Fraud Prevention experience", category: "Specialized Experience", impact: "Continuous transaction monitoring, early anomaly detection, and chargeback mitigation in high-volume operations." },
             { id: "kpi-ratio", number: "0.150 ➔ 0.030", label: "Fraud Ratio (-80%)", icon: "fas fa-chart-line", target: "logro-fraude", tooltip: "View fraud ratio reduction achievement", category: "Business Impact", impact: "Risk rules and scoring optimization drastically reducing direct financial losses and false positives." },
             { id: "kpi-bancaria", number: "+15 Years", label: "Banking Sector", icon: "fas fa-university", target: "exp-bancaria", tooltip: "View banking sector experience", category: "Financial Career", impact: "Strong understanding of financial business, foreign trade, exchange regulations, reconciliations, and fund traceability." },
-            { id: "kpi-proyectos", number: "10 Projects", label: "Data Analytics", icon: "fas fa-diagram-project", target: "proyectosSection", tooltip: "View Data Analytics projects", category: "Projects & Portfolio", impact: "Development of analytical solutions and interactive dashboards in Power BI, BigQuery, advanced Excel, SQL, Python, GTM, GA4, and Looker Studio." },
+            { id: "kpi-proyectos", number: "11 Projects", label: "Data Analytics & BI", icon: "fas fa-diagram-project", target: "proyectosSection", tooltip: "View Data Analytics & BI projects", category: "Projects & Portfolio", impact: "Development of analytical solutions and interactive dashboards in Power BI, BigQuery, advanced Excel, SQL, Python, GTM, GA4, and Looker Studio." },
             { id: "kpi-certificados", number: "11 Certificates", label: "Data Analytics + AI", icon: "fas fa-certificate", target: "certificationsSection", tooltip: "View Certificates in Data Analytics + AI", category: "Certifications & Training", impact: "Professional credentials issued by Udemy, IBM SkillsBuild, GCBA Talento Tech, Analytics Way, and Datax." },
             { id: "kpi-herramientas", number: "+10 Tools", label: "Technical Skills + AI", icon: "fas fa-tools", target: "skillsSection", tooltip: "View Technical Skills & Tools", category: "Tech Stack", impact: "Technical mastery in Power BI, SQL, Python, Excel, Google Sheets, GTM, GA4, BigQuery, Supabase, and Generative AI workflows." }
         ];
@@ -4956,6 +4974,38 @@ function initTelemetryListeners() {
 
                 // Datos Multilingües de Proyectos
         const projectsData = [
+            {
+                name: {
+                    es: "BI Consulting — E-Commerce End-to-End Analytics",
+                    en: "BI Consulting — E-Commerce End-to-End Analytics"
+                },
+                icon: "fas fa-chart-area",
+                url: "https://github.com/rubenbarrios-bigdata/bi-consulting-ecommerce-analytics",
+                pbiUrl: "https://datastudio.google.com/reporting/09567fb9-55f4-4e64-b537-4e24e1f0f8e8",
+                isMvp: true,
+                badge: {
+                    es: "Google Sheets · Data Studio · Apps Script | E2E",
+                    en: "Google Sheets · Data Studio · Apps Script | E2E"
+                },
+                pillText: {
+                    es: "Repositorio",
+                    en: "Repository"
+                },
+                bullets: {
+                    es: [
+                        "<strong>Etapa 1 — Fundamentos & Gobernanza:</strong> Definición de ROI de BI, marco ético y de privacidad de datos, y benchmarking con fuentes públicas.",
+                        "<strong>Etapa 2 — Calidad de Datos & ETL (Google Sheets):</strong> Auditoría de 6 dimensiones de calidad, limpieza/normalización y modelado relacional con estadística descriptiva.",
+                        "<strong>Etapa 3 — Dashboard Ejecutivo (Looker Studio):</strong> Tablero interactivo con KPIs MoM, métricas calculadas y filtrado cruzado por región, categoría y medio de pago.",
+                        "<strong>Etapa 4 — Storytelling & Automatización (Google Slides):</strong> Diagnóstico estratégico para el Directorio (cuello de botella en cobranzas y plan de acción ROI) automatizado con Google Apps Script."
+                    ],
+                    en: [
+                        "<strong>Stage 1 — Foundations & Governance:</strong> BI ROI definition, ethical & data privacy framework, and public source benchmarking.",
+                        "<strong>Stage 2 — Data Quality & ETL (Google Sheets):</strong> 6-dimension data quality audit, cleaning/normalization, and relational modeling with descriptive statistics.",
+                        "<strong>Stage 3 — Executive Dashboard (Looker Studio):</strong> Interactive dashboard with MoM KPIs, calculated metrics, and cross-filtering by region, category, and payment method.",
+                        "<strong>Stage 4 — Storytelling & Automation (Google Slides):</strong> Strategic executive diagnosis (collections bottleneck & ROI action plan) automated via Google Apps Script."
+                    ]
+                }
+            },
             {
                 name: {
                     es: "Analítica Digital & Paid Media End-to-End – NovaShop",
@@ -5718,7 +5768,7 @@ function renderProjects(lang = 'es') {
                 'exp-fraude': { id: 'kpi-fraude', num: '+4 Años', label: 'Analista de Datos' },
                 'logro-fraude': { id: 'kpi-ratio', num: '0,150 ➔ 0,030', label: 'Ratio Fraude (-80%)' },
                 'exp-bancaria': { id: 'kpi-bancaria', num: '+15 Años', label: 'Sector Bancario' },
-                'proyectosSection': { id: 'kpi-proyectos', num: '10 Proyectos', label: 'Análisis de Datos' },
+                'proyectosSection': { id: 'kpi-proyectos', num: '11 Proyectos', label: 'Análisis de Datos & BI' },
                 'certificationsSection': { id: 'kpi-certificados', num: '11 Certificados', label: 'Análisis de Datos + IA' },
                 'skillsSection': { id: 'kpi-herramientas', num: '+10 Herramientas', label: 'Habilidades Técnicas + IA' }
             };
@@ -5828,7 +5878,7 @@ function renderProjects(lang = 'es') {
                     <li>Captación y fidelización de clientes, ventas de productos y servicios, y atención al cliente.</li>
                     <li>Cumplimiento constante de metas comerciales.</li>
                 </ul>`,
-                proyectosTitle: '<i class="fas fa-project-diagram"></i>Proyectos de Análisis de Datos',
+                proyectosTitle: '<i class="fas fa-project-diagram"></i>Proyectos de Análisis de Datos & BI',
                 repoBtnText: '<i class="fab fa-github"></i> Ver Repositorio',
                 skillsTitle: '<i class="fas fa-tools"></i>Habilidades Técnicas',
                 skillGroup1: '<i class="fas fa-database"></i> Business Intelligence & Data',
@@ -5964,7 +6014,7 @@ function renderProjects(lang = 'es') {
                     <li>Client acquisition and retention, sales of financial products and services, and customer care.</li>
                     <li>Consistent achievement of commercial sales goals.</li>
                 </ul>`,
-                proyectosTitle: '<i class="fas fa-project-diagram"></i>Data Analysis Projects',
+                proyectosTitle: '<i class="fas fa-project-diagram"></i>Data Analysis & BI Projects',
                 repoBtnText: '<i class="fab fa-github"></i> View Repository',
                 skillsTitle: '<i class="fas fa-tools"></i>Technical Skills',
                 skillGroup1: '<i class="fas fa-database"></i> Business Intelligence & Data',
