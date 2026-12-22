@@ -1563,10 +1563,16 @@
         .cert-subline {
             display: flex;
             align-items: center;
+            flex-wrap: wrap;
             gap: 8px;
             margin-top: 3px;
             font-size: 0.74rem;
             color: var(--text-muted);
+        }
+
+        .cert-subline > span:last-child {
+            white-space: nowrap;
+            flex-shrink: 0;
         }
 
         .cert-issuer-pill {
@@ -5341,7 +5347,7 @@ function renderProjects(lang = 'es') {
                 id: "cert-trabajo-equipo",
                 title: { es: "Trabajo en Equipo en el Ámbito Laboral", en: "Teamwork in the Workplace" },
                 issuer: "Agencia de Habilidades para el Futuro",
-                date: { es: "Mar. 2026", en: "Mar 2026" },
+                date: { es: "Mar 2026", en: "Mar 2026" },
                 category: "soft",
                 icon: "fa-users-cog",
                 image: "certs_images/Certificado_Trabajo_en_Equipo.png",
