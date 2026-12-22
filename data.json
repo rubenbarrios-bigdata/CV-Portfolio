@@ -53,7 +53,7 @@
     },
     {
       "id": "kpi-certificados",
-      "number": "11 Certificados",
+      "number": "12 Certificados",
       "label": "Análisis de Datos + IA",
       "icon": "fas fa-certificate",
       "target": "certificationsSection",
